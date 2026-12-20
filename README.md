@@ -1,6 +1,6 @@
 ![Korea Local Dispatch Banner](./assets/kld-banner.png)
 
-# Korea Local Dispatch 🇰🇷
+# Korea Local Dispatch
 
 ### Seoul Local & Travel Guide — by Jessy
 
